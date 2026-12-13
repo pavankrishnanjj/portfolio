@@ -3,15 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Pavan Krishnan — Full-stack developer, future AI engineer</title>
+<title>Pavan Krishnan — Full-stack developer, learning AI</title>
 <meta name="claude:search" content="A dark, highly interactive personal portfolio for a computer science student and full-stack developer. A glowing white line draws itself down the page as you scroll, live chrome ribbons bend toward the cursor, a 3D dashboard holds a working terminal, projects slide sideways, and skills form a draggable constellation. Monochrome with one serif italic accent, like a premium product launch site.">
 <meta name="description" content="Pavan Krishnan J J — B.Tech CSE student building full-stack web apps and DevOps pipelines, working toward AI engineering.">
 <meta name="theme-color" content="#14213D">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='8' fill='%23FF6B5B'/%3E%3Cpath d='M7 18.5l4.5-5 3.5 3 6-7.5' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Pavan Krishnan J J — Full-stack developer, future AI engineer">
-<meta property="og:description" content="CSE student at Amal Jyothi shipping full-stack apps and cloud pipelines, on the way to AI engineering. Open to internships.">
-<meta name="twitter:card" content="summary">
+<meta property="og:title" content="Pavan Krishnan J J — Full-stack developer, learning AI">
+<meta property="og:description" content="CSE student at Amal Jyothi shipping full-stack apps, cloud pipelines and an Android app, learning toward AI. Open to internships.">
+<meta property="og:url" content="https://pavankrishnan.vercel.app/">
+<meta property="og:image" content="https://pavankrishnan.vercel.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://pavankrishnan.vercel.app/og.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
@@ -97,6 +102,14 @@ h1 .serif{font-size:1.08em;letter-spacing:-.02em;display:inline-block;min-width:
  #copy{margin-top:48px}
  .sub br{display:none}
  .stagearea{margin-top:44px;padding-bottom:24px}
+}
+@media (max-width:600px){
+ #copy{margin-top:20px}
+ .tag{margin-bottom:18px;padding:6px 10px 6px 6px}.tag .t{font-size:13px}
+ h1{font-size:clamp(38px,10.6vw,46px);margin-bottom:14px}
+ .sub{font-size:16px;margin-bottom:22px}
+ .ctas{gap:12px}.primary{padding:14px 26px}
+ .meta{margin-top:14px;gap:4px 14px}
  #dashwrap{width:94%}
 }
 </style>
@@ -108,9 +121,9 @@ h1 .serif{font-size:1.08em;letter-spacing:-.02em;display:inline-block;min-width:
       <canvas id="rib"></canvas>
     </div>
   </div>
-  <i class="ga" data-ln style="left:var(--lx);top:64px"></i>
-  <i class="ga" data-ln style="top:30%"></i>
-  <i class="ga" data-ln style="top:92%"></i>
+  <i class="ga hl" data-ln style="left:var(--lx);top:64px"></i>
+  <i class="ga hl" data-ln style="top:30%"></i>
+  <i class="ga hl" data-ln style="top:92%"></i>
 
   <nav class="top" aria-label="Main">
     <div class="left">
@@ -267,7 +280,7 @@ h1 .serif{font-size:1.08em;letter-spacing:-.02em;display:inline-block;min-width:
 
             <div class="view" data-view="overview" style="display:contents">
               <div class="kpis">
-                <div class="pane kpi"><div class="l">Projects deployed</div><div class="n">3</div><div class="d">Vercel · Render · AWS</div></div>
+                <div class="pane kpi"><div class="l">Live deployments</div><div class="n">3</div><div class="d">Vercel · Render · AWS</div></div>
                 <div class="pane kpi"><div class="l">Main stack</div><div class="n">MERN</div><div class="d">React · Express · MongoDB</div></div>
                 <div class="pane kpi"><div class="l">CI/CD</div><div class="n">GitHub</div><div class="d">Actions → Docker → AWS</div></div>
                 <div class="pane kpi"><div class="l"><span class="live"></span>Now learning</div><div class="n">Python</div><div class="d m">for AI / ML next</div></div>
@@ -285,7 +298,7 @@ h1 .serif{font-size:1.08em;letter-spacing:-.02em;display:inline-block;min-width:
                   </svg>
                 </div>
                 <div class="pane panel">
-                  <div class="ph"><b>2027 goals</b><span>3 of 4 on track</span></div>
+                  <div class="ph"><b>2027 goals</b><span>In progress</span></div>
                   <div id="goals"></div>
                 </div>
               </div>
@@ -338,7 +351,7 @@ h1 .serif{font-size:1.08em;letter-spacing:-.02em;display:inline-block;min-width:
   <i class="ga" data-ln style="top:12%"></i>
   <div class="qin">
     <div class="qmark" aria-hidden="true">“</div>
-    <p id="words" aria-label="I started with HTML and a to-do list. Now I ship full-stack apps to the cloud, and I'm working toward building AI that people actually use every day."></p>
+    <p id="words" aria-label="I started with HTML and a single web page. Now I ship full-stack apps to the cloud, and I'm working toward building AI that people actually use every day."></p>
     <div class="hint" id="qhint">Hover the underlined words for a peek.</div>
     <div class="author">
       <div><div class="nm">Pavan Krishnan J J</div><div class="rl">B.Tech CSE, Amal Jyothi College of Engineering</div></div>
@@ -369,7 +382,7 @@ h1 .serif{font-size:1.08em;letter-spacing:-.02em;display:inline-block;min-width:
 
 <section id="journey" class="jr">
   <div class="head">
-    <h2>From a to-do list to <span class="serif">AI.</span></h2>
+    <h2>From a first web page to <span class="serif">AI.</span></h2>
     <p class="lede">Follow the line. Each step lights up as you reach it.</p>
   </div>
   <ol class="tl" id="tl"></ol>
@@ -565,16 +578,15 @@ if(reduce)root.classList.add('static');
 const EMAIL='work.pavan07@gmail.com';
 const GH='https://github.com/pavankrishnanjj';
 const PROJECTS=[
- {id:'todo',short:'Todo App',name:'MERN Todo App',status:'Live',year:'2026',desc:'Full-stack task manager: React frontend, Express API, MongoDB Atlas database.',long:'My first real full-stack app, built step by step from scratch instead of copying finished code. The React frontend is on Vercel, the Express API on Render and the data in MongoDB Atlas, so it is a complete three-part deployment.',tags:['React','Node','Express','MongoDB'],live:'https://mern-todo-app-weld-seven.vercel.app/',code:'https://github.com/pavankrishnanjj/mern-todo-app'},
- {id:'docker',short:'Docker CI/CD',name:'Dockerised To-do on AWS',status:'Shipped',year:'Dec 2026',desc:'Containerised MERN app with a GitHub Actions pipeline that deploys to AWS.',long:'Built during the Industry Immersion Program on DevOps at NeST Digital Academy. The app runs in Docker containers, and every push triggers a GitHub Actions workflow that builds the images and deploys them to AWS.',tags:['Docker','GitHub Actions','AWS'],code:'https://github.com/pavankrishnanjj/docker-to-do'},
  {id:'attendance',short:'Skippr',name:'Skippr — attendance calculator',status:'Live · Android',year:'Dec 2026',desc:'Know before you skip. Pulls your attendance from the college portal and shows what every leave would cost.',long:'A free Android app for students at Amal Jyothi College of Engineering. It pulls your attendance straight from the AES portal and shows exactly what a leave would cost you, whether a full day, a half day or a single period. Midu, its built-in assistant, answers attendance questions. It also tracks class tasks, assignments and tests with reminders, counts duty leave for fests and hackathons as present, and sends a morning briefing, alerts before must-attend classes and a home-screen widget with your percentage. Not an official college app.',tags:['Android','Portal sync','AI assistant','Widgets'],live:'https://getskippr.vercel.app/',liveLabel:'Get the app ↗'},
+ {id:'todo',short:'MERN → AWS',name:'Full-stack app, local to cloud',status:'Live',year:'2026',desc:'A React, Express and MongoDB app I built from scratch, then containerised and shipped to AWS with CI/CD.',long:'I built a full-stack task manager step by step: React frontend on Vercel, Express API on Render, data in MongoDB Atlas. Then, in the DevOps program at NeST Digital Academy, I put the same stack into Docker containers and wired up a GitHub Actions pipeline that builds and deploys it to AWS on every push. One project, two deployments: a hosted web app and a containerised cloud pipeline.',tags:['React','Express','MongoDB','Docker','GitHub Actions','AWS'],live:'https://mern-todo-app-weld-seven.vercel.app/',code:'https://github.com/pavankrishnanjj/mern-todo-app',code2:'https://github.com/pavankrishnanjj/docker-to-do',code2Label:'Docker + AWS code ↗',art:'docker'},
  {id:'expense',short:'Expense Tracker',name:'Expense Tracker',status:'In progress',year:'Dec 2026',desc:'A zero-cost Android app with local storage and CSV/JSON export.',long:'An Android expense tracker that costs nothing to run: everything is stored on the phone, and you can export it as CSV or JSON whenever you want.',tags:['Android','Local storage']}
 ];
 const SK=[
- ['HTML & CSS',85,'Frontend',['todo']],['JavaScript',75,'Frontend',['todo','docker']],['React',65,'Frontend',['todo','docker']],
- ['Node / Express',65,'Backend & data',['todo','docker']],['MongoDB',60,'Backend & data',['todo','docker']],['Python',45,'Backend & data',[]],
- ['Git & GitHub',75,'DevOps',['todo','docker']],['Docker',55,'DevOps',['docker']],['GitHub Actions',50,'DevOps',['docker']],
- ['AWS',40,'Cloud',['docker']],['Vercel / Render',70,'Cloud',['todo']],['Linux shell',50,'Cloud',['docker']],
+ ['HTML & CSS',85,'Frontend',['todo']],['JavaScript',75,'Frontend',['todo']],['React',65,'Frontend',['todo']],
+ ['Node / Express',65,'Backend & data',['todo']],['MongoDB',60,'Backend & data',['todo']],['Python',45,'Backend & data',[]],
+ ['Git & GitHub',75,'DevOps',['todo','attendance']],['Docker',55,'DevOps',['todo']],['GitHub Actions',50,'DevOps',['todo']],
+ ['AWS',40,'Cloud',['todo']],['Vercel / Render',70,'Cloud',['todo','attendance']],['Linux shell',50,'Cloud',['todo']],
  ['Android',30,'Mobile',['expense','attendance']]
 ].map(([n,v,g,p])=>({n,v,g,p}));
 const GOALS=[['Finish Python course',60],['First ML project',35],['Land an internship',50],['Launch this site',100]];
@@ -614,7 +626,7 @@ function art(id){
  return w+`<rect x="56" y="18" width="208" height="150" rx="12" fill="${S}.03)" stroke="${S}.16)"/><text x="76" y="46" fill="${S}.5)" font-size="11" font-family="Inter,sans-serif">This month · sample</text><text x="76" y="70" fill="#F4EDE0" font-size="20" font-weight="600" font-family="Inter Tight,Inter,sans-serif">₹12,480</text>`+[30,52,24,64,40,58,34].map((h,i)=>`<rect x="${80+i*24}" y="${150-h}" width="14" height="${h}" rx="3" fill="${S}${i===3?'.9':'.25'})"/>`).join('')+`</svg>`;
 }
 const PEEK={
- todo:['MERN Todo App','Live on Vercel + Render. React, Express and MongoDB.',art('todo')],
+ todo:['Full-stack app, local to cloud','React, Express and MongoDB, live on Vercel and shipped to AWS with Docker.',art('todo')],
  docker:['To the cloud','Docker images built by GitHub Actions and deployed to AWS.',art('docker')],
  ai:['Next stop: AI','Python now, then machine learning and computer vision.',`<svg viewBox="0 0 320 180" aria-hidden="true">${Array.from({length:3},(_,c)=>Array.from({length:[3,4,2][c]},(_,r)=>{const n=[3,4,2][c];return [70+c*90,90+(r-(n-1)/2)*36]})).map((col,c,a)=>col.map(([x,y])=>(a[c+1]||[]).map(([x2,y2])=>`<line x1="${x}" y1="${y}" x2="${x2}" y2="${y2}" stroke="${S}.18)"/>`).join('')+`<circle cx="${x}" cy="${y}" r="7" fill="${c===2?'#F4EDE0':'#14213D'}" stroke="#F4EDE0"/>`).join('')).join('')}</svg>`]
 };
@@ -630,7 +642,7 @@ const groups=['Frontend','Backend & data','DevOps','Cloud'];
 $('#skills').innerHTML=groups.map(g=>`<div class="pane panel"><div class="ph"><b>${esc(g)}</b><span>Self-rated</span></div>${SK.filter(s=>s.g===g).map(s=>bar(s.n,s.v)).join('')}</div>`).join('');
 $('#learn').innerHTML=LEARN.map(s=>`<div class="pane step${s.now?' now':''}"><div class="when">${esc(s.when)}</div><h4>${esc(s.t)}</h4><p>${esc(s.p)}</p></div>`).join('');
 $('#tl').innerHTML=JOURNEY.map(j=>`<li><span class="dot" data-ln></span><div class="when">${esc(j.when)}</div><h3>${esc(j.t)}</h3><p>${esc(j.p)}</p></li>`).join('');
-$('#track').innerHTML=PROJECTS.map(p=>`<button class="pcard" type="button" data-open="${p.id}"><div class="art">${art(p.id)}</div><div class="bd"><span class="st">${esc(p.status)} · ${esc(p.year)}</span><h3>${esc(p.name)}</h3><p>${esc(p.desc)}</p><span class="tags">${p.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</span><span class="more">View details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></button>`).join('');
+$('#track').innerHTML=PROJECTS.map(p=>`<button class="pcard" type="button" data-open="${p.id}"><div class="art">${art(p.art||p.id)}</div><div class="bd"><span class="st">${esc(p.status)} · ${esc(p.year)}</span><h3>${esc(p.name)}</h3><p>${esc(p.desc)}</p><span class="tags">${p.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</span><span class="more">View details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></button>`).join('');
 $('#hsn').textContent='1 / '+PROJECTS.length;
 
 /* ---------- project modal ---------- */
@@ -638,7 +650,7 @@ const pm=$('#pm');
 function openProject(id){
  const p=PROJECTS.find(x=>x.id===id);if(!p)return;
  if($('#tdlg').open)closeTerm();
- $('#pmc').innerHTML=`<button class="x" type="button" aria-label="Close" data-close>✕</button><div class="art">${art(p.id)}</div><div class="status" style="font-size:13px;color:var(--dim)">${esc(p.status)} · ${esc(p.year)}</div><h3>${esc(p.name)}</h3><p>${esc(p.long)}</p><div class="tags">${p.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div><div class="row">${p.live?`<a class="primary" href="${esc(p.live)}">${esc(p.liveLabel||'Open live demo ↗')}</a>`:''}${p.code?`<a class="btn2" href="${esc(p.code)}">View code ↗</a>`:''}${!p.live&&!p.code?'<span class="hint">In development.</span>':''}</div>`;
+ $('#pmc').innerHTML=`<button class="x" type="button" aria-label="Close" data-close>✕</button><div class="art">${art(p.art||p.id)}</div><div class="status" style="font-size:13px;color:var(--dim)">${esc(p.status)} · ${esc(p.year)}</div><h3>${esc(p.name)}</h3><p>${esc(p.long)}</p><div class="tags">${p.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div><div class="row">${p.live?`<a class="primary" href="${esc(p.live)}">${esc(p.liveLabel||'Open live demo ↗')}</a>`:''}${p.code?`<a class="btn2" href="${esc(p.code)}">View code ↗</a>`:''}${p.code2?`<a class="btn2" href="${esc(p.code2)}">${esc(p.code2Label)}</a>`:''}${!p.live&&!p.code?'<span class="hint">In development.</span>':''}</div>`;
  pm.showModal();
 }
 pm.addEventListener('click',e=>{if(e.target===pm||e.target.closest('[data-close]'))pm.close()});
@@ -684,8 +696,8 @@ const CMDS={
   …and a few secrets.`,
  whoami:()=>`Pavan Krishnan J J
 B.Tech Computer Science, Amal Jyothi College of Engineering (2025–29)
-Full-stack developer → future AI engineer. Based in Kerala, India.`,
- about:()=>`I started with HTML and a to-do list. Now I ship full-stack apps to the cloud,
+Full-stack developer, learning toward AI. Based in Kerala, India.`,
+ about:()=>`I started with HTML and a single web page. Now I ship full-stack apps to the cloud,
 and I'm working toward building AI that people actually use every day.`,
  projects:()=>PROJECTS.map((p,i)=>`  ${i+1}  ${esc(p.name.padEnd(26))}<span class="m">${esc(p.status)}</span>`).join('\n')+`\n<span class="m">Type</span> open 1 <span class="m">to see details.</span>`,
  skills:()=>groups.map(g=>`<span class="c">${esc(g)}</span>\n`+SK.filter(s=>s.g===g).map(s=>`  ${esc(s.n.padEnd(16))}${'█'.repeat(Math.round(s.v/10))}${'░'.repeat(10-Math.round(s.v/10))} ${s.v}%`).join('\n')).join('\n')+`\n<span class="m">Self-rated, and honest about it.</span>`,
@@ -807,7 +819,7 @@ if(!reduce)setInterval(()=>{if(document.hidden)return;mi=(mi+1)%MORPH.length;scr
 
 /* ---------- quote words + peeks ---------- */
 const W=$('#words');
-const TEXT="I started with HTML and a to-do list. Now I ship *full-stack apps* to the cloud, and I'm working toward building AI that people actually use every day.";
+const TEXT="I started with HTML and a single web page. Now I ship *full-stack apps* to the cloud, and I'm working toward building AI that people actually use every day.";
 const PK={'full-stack':'todo','apps':'todo','cloud,':'docker','AI':'ai'};
 let serif=false;
 W.innerHTML=TEXT.split(' ').map(w=>{const s=w.startsWith('*'),e=w.replace(/[.,]$/,'').endsWith('*');if(s)serif=true;const sc=serif;if(e)serif=false;const clean=w.replace(/\*/g,'');const pk=PK[clean];
@@ -891,7 +903,7 @@ const thr=$('#thread'),tpth=$('#tp'),tg=$('#tg'),thd=$('#thd');let TL=0,TS=[],do
 function buildThread(){
  const H=document.documentElement.scrollHeight,Wd=document.documentElement.clientWidth;
  thr.setAttribute('width',Wd);thr.setAttribute('height',H);thr.setAttribute('viewBox',`0 0 ${Wd} ${H}`);
- const pts=$$('[data-ln]').map(e=>{const r=e.getBoundingClientRect();return[r.left+r.width/2,r.top+r.height/2+scrollY]}).filter(p=>p[1]>0);
+ const pts=$$('[data-ln]').filter(e=>!(innerWidth<700&&e.classList.contains('hl'))).map(e=>{const r=e.getBoundingClientRect();return[r.left+r.width/2,r.top+r.height/2+scrollY]}).filter(p=>p[1]>0);
  if(pts.length<2)return;
  let d=`M${pts[0][0].toFixed(1)} ${pts[0][1].toFixed(1)}`;
  for(let i=1;i<pts.length;i++){const[a,b]=pts[i-1],[c,e]=pts[i];const m=(e-b)/2;d+=` C${a.toFixed(1)} ${(b+m).toFixed(1)} ${c.toFixed(1)} ${(e-m).toFixed(1)} ${c.toFixed(1)} ${e.toFixed(1)}`}
